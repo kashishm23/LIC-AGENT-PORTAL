@@ -1,0 +1,24 @@
+body{
+    margin:0;
+    background:#f5f7fa;
+    font-family:'Segoe UI',sans-serif;
+}
+
+.nav-link{
+    padding:12px;
+    border-radius:8px;
+    transition:.3s;
+}
+
+.nav-link:hover{
+    background:#0d6efd;
+    color:white;
+}
+
+.card{
+    border-radius:15px;
+}
+
+.table{
+    background:white;
+}
